@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+streamlit
+google-genai
+matplotlib
+pandas
+python-dotenv
+requests
+pytest
+httpx
+

@@ -1,0 +1,24 @@
+# Local environment variables (contains your GEMINI_API_KEY)
+.env
+
+# Python virtual environment
+.venv/
+env/
+venv/
+ENV/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# SQLite Database containing complaints
+*.db
+complaints.db-journal
+
+# Testing cache
+.pytest_cache/
+
+# Streamlit configurations
+.streamlit/
